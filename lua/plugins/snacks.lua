@@ -100,7 +100,9 @@ return {
                     --                     },
                     {
                         section = "terminal",
-                        cmd = "ascii-image-converter D:/CR7/cr7_ss16.jpg -C -b -d 45,25",
+                        cmd = "ascii-image-converter "
+                            .. vim.fn.stdpath("config")
+                            .. "/lua/plugins/CR7/cr7_ss16.jpg -C -b -d 45,25",
                         height = 27,
                         padding = 1,
                     },
